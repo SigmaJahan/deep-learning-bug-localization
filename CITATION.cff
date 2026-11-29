@@ -5,7 +5,7 @@ type: software
 authors:
   - family-names: "Jahan"
     given-names: "Sigma"
-repository-code: "https://github.com/SigmaJahan/Bug-Localization-Challenges-DL"
+repository-code: "https://github.com/SigmaJahan/deep-learning-bug-localization"
 license: MIT
 preferred-citation:
   type: article
