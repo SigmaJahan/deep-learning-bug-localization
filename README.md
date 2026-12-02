@@ -11,6 +11,19 @@ Software bugs cost the global economy billions of dollars annually and claim \~5
 
 **[Read the Paper](./EMSE_2025_Final.pdf)**
 
+<p align="center">
+  <img src="figures/study-overview.png" alt="Schematic diagram of the empirical study covering baseline implementation, bug taxonomy and extrinsic versus intrinsic bugs">
+  <br>
+  <em>Schematic diagram of our empirical study.</em>
+</p>
+
+<p align="center">
+  <img src="figures/map-dl-vs-traditional.png" alt="MAP of five techniques on deep learning and traditional software bugs" width="54%">
+  <img src="figures/map-by-bug-type.png" alt="Heatmap of MAP for each technique and deep learning bug type" width="42%">
+  <br>
+  <em>Left, all five techniques localize deep learning bugs (DLSW) worse than traditional software bugs (NDLSW). Right, MAP varies by bug type, with tensor bugs easiest and GPU bugs hardest.</em>
+</p>
+
 ---
 
 ## System Requirements
