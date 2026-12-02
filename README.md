@@ -258,7 +258,11 @@ If you use this code or dataset, please cite our paper:
   author  = {Sigma Jahan and Mehil B. Shah and Mohammad Masudur Rahman},
   title   = {Towards Understanding the Challenges of Bug Localization in Deep Learning Systems},
   journal = {Empirical Software Engineering},
+  volume  = {30},
+  number  = {6},
+  pages   = {156},
   year    = {2025},
+  doi     = {10.1007/s10664-025-10707-0}
 }
 ```
 

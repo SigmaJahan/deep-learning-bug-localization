@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite the paper below."
+title: "Towards Understanding the Challenges of Bug Localization in Deep Learning Systems (replication package)"
+type: software
+authors:
+  - family-names: "Jahan"
+    given-names: "Sigma"
+repository-code: "https://github.com/SigmaJahan/deep-learning-bug-localization"
+license: MIT
+preferred-citation:
+  type: article
+  title: "Towards Understanding the Challenges of Bug Localization in Deep Learning Systems"
+  authors:
+    - family-names: "Jahan"
+      given-names: "Sigma"
+    - family-names: "Shah"
+      given-names: "Mehil B."
+    - family-names: "Rahman"
+      given-names: "Mohammad Masudur"
+  journal: "Empirical Software Engineering"
+  volume: 30
+  issue: 6
+  number: 156
+  year: 2025
+  doi: "10.1007/s10664-025-10707-0"
